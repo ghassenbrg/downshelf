@@ -140,13 +140,15 @@ links to) deploys with the **Deploy website** workflow.
    `gh api -X POST repos/ghassenbrg/downshelf/pages -f build_type=workflow`.
 2. Push to `main` (or run the workflow manually). The site appears at
    `https://ghassenbrg.github.io/downshelf/`.
-3. *Optional custom domain* (for example `downshelf.ghassen.io`): add a DNS
-   `CNAME` record pointing to `ghassenbrg.github.io`, add the domain under
-   **Settings → Pages**, and once GitHub verifies it, commit a
-   `website/CNAME` file containing the domain and enable **Enforce HTTPS**.
-   Then update the URLs in the listing, `homepage_url` in the manifest,
-   `package.json` and the README. The site uses relative links, so it works on
-   both addresses.
+3. *Custom domain.* Downshelf uses `downshelf.ghassen.io`: a DNS `CNAME`
+   record points it to `ghassenbrg.github.io`, and the domain is set under
+   **Settings → Pages** (with the **GitHub Actions** source no `CNAME` file is
+   needed). Once GitHub has issued the certificate, turn on **Enforce HTTPS**,
+   or run `gh api -X PUT repos/ghassenbrg/downshelf/pages -F https_enforced=true`.
+   If the certificate stays pending, remove the domain in **Settings → Pages**
+   and add it again. The listing, `homepage_url` in the manifest,
+   `package.json` and the README all use this address; update them together
+   if it changes. The site uses relative links, so it works on any address.
 
 ## 6. You're done
 

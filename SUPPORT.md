@@ -7,6 +7,6 @@ using the matching template. Include:
 - the rule(s) involved, as shown in the rule list;
 - what **Test a download** says for the link (remove private tokens from URLs).
 
-The [guide](https://ghassenbrg.github.io/downshelf/guide.html) covers
+The [guide](https://downshelf.ghassen.io/guide.html) covers
 patterns, priority and saving outside the Downloads folder. For security
 reports, see [SECURITY.md](SECURITY.md).

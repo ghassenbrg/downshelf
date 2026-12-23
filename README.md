@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <a href="https://ghassenbrg.github.io/downshelf/">Website</a> ·
-  <a href="https://ghassenbrg.github.io/downshelf/guide.html">Guide</a> ·
-  <a href="https://ghassenbrg.github.io/downshelf/privacy.html">Privacy</a>
+  <a href="https://downshelf.ghassen.io/">Website</a> ·
+  <a href="https://downshelf.ghassen.io/guide.html">Guide</a> ·
+  <a href="https://downshelf.ghassen.io/privacy.html">Privacy</a>
 </p>
 
 <p align="center">

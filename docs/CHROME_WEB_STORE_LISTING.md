@@ -13,12 +13,15 @@ current wording is the source of truth.
 | Summary (from manifest, ≤132 chars) | Automatically sort downloads into folders with simple rules by website, URL, file name or file type. |
 | Category | Productivity › Tools |
 | Language | English |
-| Official URL / Homepage | https://ghassenbrg.github.io/downshelf/ |
+| Official URL / Homepage | https://downshelf.ghassen.io/ |
 | Support URL | https://github.com/ghassenbrg/downshelf/issues |
-| Privacy policy URL | https://ghassenbrg.github.io/downshelf/privacy.html |
+| Privacy policy URL | https://downshelf.ghassen.io/privacy.html |
 
-If you later move the website to a custom domain (see [HOWTO](../HOWTO.md#5-github-pages-website)),
-update these three URLs and `homepage_url` in `extension/manifest.json`.
+The website is served from the custom domain `downshelf.ghassen.io` (see
+[HOWTO](../HOWTO.md#5-github-pages-website)). The privacy policy URL must
+answer over HTTPS before you submit: check it with
+`curl -I https://downshelf.ghassen.io/privacy.html`. If the domain ever
+changes, update these three URLs and `homepage_url` in `extension/manifest.json`.
 
 ### Description
 
